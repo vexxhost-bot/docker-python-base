@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: © 2025 VEXXHOST, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-FROM ghcr.io/vexxhost/ubuntu-cloud-archive:2024.2@sha256:5fc896ea0ea168f7327bd351bfae7ba3b190135283ba25a3705d16b8bf26aa3c
+FROM ghcr.io/vexxhost/ubuntu-cloud-archive:2024.2@sha256:0cf1a7d792da75ebbe5cdc3f05f52c03e2f733e69bb65a6d5c4ba786210cdecb
 ENV PATH=/var/lib/openstack/bin:$PATH
 RUN \
     apt-get update -qq && \
